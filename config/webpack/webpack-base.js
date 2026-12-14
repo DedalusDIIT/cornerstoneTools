@@ -43,11 +43,12 @@ module.exports = {
       },
       {
         test: /\.m?js$/,
-        exclude: /(node_modules)/,
+        exclude: /node_modules[\\/](?!i18next[\\/])/,
         use: {
           loader: 'babel-loader',
           options: {
             babelrc: true,
+            configFile: path.join(rootPath, '.babelrc'),
           },
         },
       },

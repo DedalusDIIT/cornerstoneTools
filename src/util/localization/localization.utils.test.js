@@ -3,6 +3,7 @@ import * as localization from './localization.utils';
 describe('localization utils', () => {
   const supportedLanguages = [
     { code: 'en', name: 'English' },
+    { code: 'de', name: 'German' },
     {
       code: 'es',
       name: 'Spanish',

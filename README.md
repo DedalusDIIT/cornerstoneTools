@@ -112,15 +112,21 @@ This library has `peerDependencies` listings for:
   - `cornerstone-web-image-loader` - JPEG/PNG images
   - `cornerstone-wado-image-loader` - DICOM images; also parses tags for tool use
 
-If you need to support the `IE11` Browser, you will need to provide polyfills as needed. Our BrowserList target:
+Node.js 14 or newer is required.
+
+If you need to support the `IE11` Browser, you will need to provide polyfills as needed.
+Localization uses i18next 26 and requires `Intl.NumberFormat`, `Intl.PluralRules`,
+and `Intl.getCanonicalLocales`; load the missing polyfills before initializing
+Cornerstone Tools. The build transpiles i18next syntax but does not provide these
+runtime polyfills. Our BrowserList target:
 
 ```json
   "browserslist": [
     "> 1%",
-    "IE 11",
     "not dead",
     "not IE < 11",
-    "not op_mini all"
+    "not op_mini all",
+    "IE 11"
   ]
 ```
 

@@ -1,6 +1,6 @@
 {
   "name": "@dedalusdiit/cornerstone-tools",
-  "version": "6.0.10-ded32",
+  "version": "6.0.10-ded33",
   "description": "Medical imaging tools for the Cornerstone library",
   "main": "./dist/cornerstoneTools.js",
   "keywords": [
@@ -21,7 +21,7 @@
     "url": "https://github.com/DedalusDIIT/cornerstoneTools.git"
   },
   "engines": {
-    "node": ">=8.16.0"
+    "node": ">=14.0.0"
   },
   "scripts": {
     "build": "npm run test && npm run clean:dist && npm run version && npm run build:prod && npm run build:dev",
@@ -61,9 +61,9 @@
     "cornerstone-core": "^2.6.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.5.0",
+    "@babel/core": "^7.28.0",
     "@babel/plugin-transform-runtime": "^7.5.0",
-    "@babel/preset-env": "^7.5.0",
+    "@babel/preset-env": "^7.28.0",
     "all-contributors-cli": "5.11.0",
     "babel-jest": "^25.1.0",
     "babel-loader": "^8.0.4",
@@ -99,7 +99,7 @@
     "@babel/runtime": "7.1.2",
     "cornerstone-math": "0.1.10",
     "decimal.js": "^10.4.2",
-    "i18next": "21.9.2"
+    "i18next": "26.3.4"
   },
   "files": [
     "dist/cornerstoneTools.js",
@@ -135,9 +135,9 @@
   },
   "browserslist": [
     "> 1%",
-    "IE 11",
     "not dead",
     "not IE < 11",
-    "not op_mini all"
+    "not op_mini all",
+    "IE 11"
   ]
 }

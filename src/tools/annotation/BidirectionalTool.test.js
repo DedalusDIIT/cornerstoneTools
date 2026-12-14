@@ -25,6 +25,7 @@ import drawLinkedTextBoxMocked from '../../drawing/drawLinkedTextBox';
 import drawLinkedMocked from '../../drawing/drawLine';
 import getNewContextMocked from '../../drawing/getNewContext.js';
 import getPixelSpacingMocked from '../../util/pixelSpacing/getPixelSpacing';
+import toolStyle from '../../stateManagement/toolStyle';
 
 // eslint-disable-next-line import/first
 import Tool from './BidirectionalTool';
@@ -92,6 +93,14 @@ describe('Bidirectional.js', () => {
         ],
       };
       const expectDrawWithColor = color => {
+        expect(drawLinkedMocked).toHaveBeenNthCalledWith(
+          2,
+          expect.anything(),
+          mockEvent.detail.element,
+          toolState.data[0].handles.perpendicularStart,
+          toolState.data[0].handles.perpendicularEnd,
+          { color, strokeWidth: toolStyle.getToolWidth() }
+        );
         expect(drawLinkedMocked).toBeCalledWith(
           expect.anything(),
           expect.anything(),
