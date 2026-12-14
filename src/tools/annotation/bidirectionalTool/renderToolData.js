@@ -78,7 +78,7 @@ export default function(evt) {
       } = data.handles;
 
       const lineOptions = { color };
-      const perpendicularLineOptions = { color, strokeWidth };
+      const perpendicularLineOptions = { color, strokeWidth: lineWidth };
 
       if (renderDashed) {
         lineOptions.lineDash = lineDash;
@@ -89,8 +89,6 @@ export default function(evt) {
       drawLine(context, element, start, end, lineOptions);
 
       // Draw perpendicular line
-      const strokeWidth = lineWidth;
-
       updatePerpendicularLineHandles(eventData, data);
 
       drawLine(
